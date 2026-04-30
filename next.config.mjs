@@ -2,7 +2,6 @@
 const nextConfig = {
   output: 'export',
   basePath: '/mercadsportfolio',
-  assetPrefix: '/mercadsportfolio/',
   images: {
     unoptimized: true,
     remotePatterns: [
@@ -25,10 +24,6 @@ const nextConfig = {
       {
         protocol: 'https',
         hostname: 'via.placeholder.com',
-      },
-      {
-        protocol: 'https',
-        hostname: 'static.vecteezy.com',
       },
     ],
   },
