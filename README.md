@@ -2,6 +2,8 @@
 
 A modern, interactive portfolio website for Rose Marie D. Mercadal - Frontend Developer & UI Designer with 6+ years of experience.
 
+**Live Demo:** https://mercadalrosemarie.github.io/mercadsportfolio/
+
 ## Features
 
 - **IDE-Style Interface** - Unique VS Code-inspired sidebar navigation
