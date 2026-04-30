@@ -1,6 +1,5 @@
 import { motion, AnimatePresence } from "framer-motion";
 import { useState, useEffect } from "react";
-import Image from "next/image";
 import { projects } from "@/components/sections/ProjectsSection";
 
 interface SidebarProps {
@@ -91,13 +90,10 @@ export default function Sidebar({ activeSection, setActiveSection }: SidebarProp
           >
             <div className="p-6 border-b border-zinc-800/50">
               <div className="w-16 h-16 rounded-full mx-auto mb-3 overflow-hidden border-2 border-purple-500/50 bg-gradient-to-br from-purple-500 to-pink-500 flex items-center justify-center text-white font-bold text-xl relative">
-                <Image
+                <img
                   src="/mercafal.jpg"
                   alt="Rose Marie D. Mercadal"
-                  width={64}
-                  height={64}
                   className="object-cover w-full h-full"
-                  priority
                   onError={(e) => {
                     const target = e.target as HTMLImageElement;
                     target.style.display = 'none';
